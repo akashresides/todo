@@ -1,2 +1,2 @@
 # todo
-a terminal todo app as a personal project
+a todo cli app as a personal project
